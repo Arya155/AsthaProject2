@@ -1,4 +1,4 @@
-# AsthaProject2 
+# knn
 This project implements a Machine Learning classification model using the K-Nearest Neighbors (KNN) algorithm on the Iris dataset. The model predicts the species of an iris flower based on sepal and petal measurements.
 
 ## Objectives
